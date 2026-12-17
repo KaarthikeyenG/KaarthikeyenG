@@ -44,21 +44,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Krypt0Hunter/cyphite-aegis"><img src="https://raw.githubusercontent.com/Krypt0Hunter/cyphite-aegis/main/docs/screenshots/unified-dashboard.png" width="100%" alt="CYPHITE AEGIS unified dashboard running on synthetic demo data"></a>
+      <a href="https://github.com/KaarthikeyenG/cyphite-aegis"><img src="https://raw.githubusercontent.com/KaarthikeyenG/cyphite-aegis/main/docs/screenshots/unified-dashboard.png" width="100%" alt="CYPHITE AEGIS unified dashboard running on synthetic demo data"></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Krypt0Hunter/cyphite-oneview"><img src="https://raw.githubusercontent.com/Krypt0Hunter/cyphite-oneview/main/docs/screenshots/overview.png" width="100%" alt="CYPHITE OneView overview running on synthetic demo data"></a>
+      <a href="https://github.com/KaarthikeyenG/cyphite-oneview"><img src="https://raw.githubusercontent.com/KaarthikeyenG/cyphite-oneview/main/docs/screenshots/overview.png" width="100%" alt="CYPHITE OneView overview running on synthetic demo data"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/Krypt0Hunter/cyphite-aegis">CYPHITE AEGIS</a></b> · <i>Built · Proprietary Showcase</i><br><br>
+      <b><a href="https://github.com/KaarthikeyenG/cyphite-aegis">CYPHITE AEGIS</a></b> · <i>Built · Proprietary Showcase</i><br><br>
       <b>Problem:</b> Security teams juggle a dozen point consoles and spend every week manually reconciling findings.<br><br>
       <b>Design:</b> Twelve modules spanning GRC, AppSec (code, mobile SAST/DAST, threat modelling), and authorised exposure management — feeding a single de-duplicated queue with owner, severity, and SLA. AI drafts and triages; analysts approve decisions.<br><br>
       <b>Stack:</b> Python · FastAPI · SQLAlchemy · React · Vite · Semgrep · Playwright · Docker · LLM APIs
     </td>
     <td width="50%" valign="top">
-      <b><a href="https://github.com/Krypt0Hunter/cyphite-oneview">CYPHITE OneView</a></b> · <i>Built · Proprietary Showcase</i><br><br>
+      <b><a href="https://github.com/KaarthikeyenG/cyphite-oneview">CYPHITE OneView</a></b> · <i>Built · Proprietary Showcase</i><br><br>
       <b>Problem:</b> Executive posture decks are compiled by hand, leaving figures untraceable during audits.<br><br>
       <b>Design:</b> Single-container CISO command centre pulling read-only scheduled snapshots across GRC, privacy, cyber defence, assurance, and IT security. Every metric stores its source and timestamp; unavailable connectors report a reason, never a misleading zero.<br><br>
       <b>Stack:</b> Python · FastAPI · PostgreSQL · React · TypeScript · Vite · Docker
@@ -97,8 +97,8 @@ An independent, security-first technology company I founded in Bengaluru in Nove
 
 | Product | Responsibility | Status |
 |---|---|---|
-| **[AEGIS](https://github.com/Krypt0Hunter/cyphite-aegis)** | Application security, third-party risk, and exposure management with human-approved workflows | Built · demo on request |
-| **[OneView](https://github.com/Krypt0Hunter/cyphite-oneview)** | Centralised security programme visibility with source and timestamp provenance on every metric | Built · demo on request |
+| **[AEGIS](https://github.com/KaarthikeyenG/cyphite-aegis)** | Application security, third-party risk, and exposure management with human-approved workflows | Built · demo on request |
+| **[OneView](https://github.com/KaarthikeyenG/cyphite-oneview)** | Centralised security programme visibility with source and timestamp provenance on every metric | Built · demo on request |
 | **[Lexa AI](https://ai.cyphite.com)** | Public source-grounded AI experience backed by Lexa | Live web |
 | **Lexa** | Shared AI layer: model routing, context retrieval, orchestration, tool adapters, tenant isolation, permission-aware execution | Core infrastructure |
 
