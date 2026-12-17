@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="46" viewBox="0 0 1080 46" role="img" aria-label="Security Engineering, Offensive Security, AI-Powered Security Systems, Founder of CYPHITE">
+  <defs>
+    <clipPath id="reveal">
+      <rect x="44" y="0" width="990" height="46"/>
+    </clipPath>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38c7f4"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 16.5px;
+      font-weight: 500;
+      letter-spacing: 0.25px;
+      fill: #dce6f5;
+    }
+    .prompt {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 16.5px;
+      font-weight: 700;
+      fill: #3b82f6;
+    }
+    .l1 { animation: slide1 18s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .l2 { animation: slide2 18s cubic-bezier(0.22, 1, 0.36, 1) infinite; opacity: 0; }
+    .l3 { animation: slide3 18s cubic-bezier(0.22, 1, 0.36, 1) infinite; opacity: 0; }
+    .bar { animation: barPulse 1.15s steps(2, start) infinite; }
+
+    @keyframes slide1 {
+      0%, 27%   { opacity: 1; transform: translateY(0); }
+      33%, 93%  { opacity: 0; transform: translateY(-10px); }
+      98%, 100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slide2 {
+      0%, 29%   { opacity: 0; transform: translateY(10px); }
+      34%, 60%  { opacity: 1; transform: translateY(0); }
+      66%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+    @keyframes slide3 {
+      0%, 62%   { opacity: 0; transform: translateY(10px); }
+      67%, 93%  { opacity: 1; transform: translateY(0); }
+      98%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+    @keyframes barPulse {
+      0% { opacity: 1; }
+      100% { opacity: 0.25; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .l1 { animation: none; opacity: 1; }
+      .l2, .l3 { animation: none; opacity: 0; }
+      .bar { animation: none; }
+    }
+  </style>
+
+  <!-- Container -->
+  <rect x="0.5" y="0.5" width="1079" height="45" rx="10" fill="#0a1222" stroke="#1e2d4a" stroke-width="1"/>
+  <!-- Left accent rail -->
+  <rect x="0.5" y="10" width="3" height="26" rx="1.5" fill="url(#accent)"/>
+  <!-- Prompt chevron -->
+  <text x="22" y="29" class="prompt">&gt;</text>
+
+  <!-- Smoothly cycling lines (zero fragile width-estimation jitter across OS fonts) -->
+  <g clip-path="url(#reveal)">
+    <text x="48" y="29" class="line l1">Security Engineering · Offensive Security · Web &amp; API Security</text>
+    <text x="48" y="29" class="line l2">AI-Powered Security Systems with Human-in-the-Loop Control</text>
+    <text x="48" y="29" class="line l3">Founder of CYPHITE™ · Building AEGIS, OneView &amp; Lexa</text>
+  </g>
+
+  <!-- Subtle right-hand live cursor indicator -->
+  <rect class="bar" x="1044" y="16" width="8" height="14" rx="1.5" fill="#3b82f6"/>
+</svg>

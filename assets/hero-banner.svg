@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Kaarthikeyen G — Cybersecurity Engineer and Founder of CYPHITE</title>
+  <desc id="hero-desc">Security engineering, offensive security, web and API security, and AI-powered security systems. Founder of CYPHITE. Bengaluru, India.</desc>
+
+  <defs>
+    <clipPath id="card">
+      <rect x="0.5" y="0.5" width="1279" height="319" rx="16"/>
+    </clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="52%" stop-color="#081224"/>
+      <stop offset="100%" stop-color="#0c1b36"/>
+    </linearGradient>
+
+    <linearGradient id="top-edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#3b82f6" stop-opacity="0.85"/>
+      <stop offset="52%" stop-color="#38c7f4" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7cb0ff"/>
+      <stop offset="100%" stop-color="#38c7f4"/>
+    </linearGradient>
+
+    <linearGradient id="sweep-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="mesh-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#060c18" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="left-vignette" cx="0%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#060c18" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dot-grid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#7cb0ff" fill-opacity="0.085"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      fill: #7cb0ff;
+    }
+    .name {
+      font-family: "Sora", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 54px;
+      font-weight: 700;
+      letter-spacing: -1.1px;
+      fill: #edf2fa;
+    }
+    .tagline {
+      font-family: "IBM Plex Sans", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 19px;
+      font-weight: 400;
+      fill: #c6d3e6;
+    }
+    .meta {
+      font-family: "IBM Plex Sans", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      fill: #8c9db8;
+    }
+    .mono-label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      fill: #64748b;
+    }
+    .dot-pulse {
+      animation: statusPulse 3.2s ease-in-out infinite;
+    }
+    .core-ring {
+      transform-origin: 1068px 158px;
+      animation: ringExpand 5s ease-out infinite;
+    }
+    .sweep {
+      animation: scanSweep 11s linear infinite;
+    }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes ringExpand {
+      0% { transform: scale(0.85); opacity: 0.55; }
+      85% { transform: scale(1.75); opacity: 0; }
+      100% { transform: scale(1.75); opacity: 0; }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(1320px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .dot-pulse, .core-ring, .sweep { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <!-- Base canvas -->
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#left-vignette)"/>
+    <rect width="1280" height="320" fill="url(#dot-grid)"/>
+
+    <!-- Subtle horizontal scan sweep -->
+    <rect class="sweep" x="0" y="0" width="180" height="320" fill="url(#sweep-grad)"/>
+
+    <!-- Top brand hairline -->
+    <rect x="0" y="0" width="1280" height="2" fill="url(#top-edge)"/>
+
+    <!-- Right-side cybersecurity network topology -->
+    <g transform="translate(0, 0)">
+      <circle cx="1068" cy="158" r="220" fill="url(#mesh-glow)"/>
+
+      <!-- Concentric defense rings -->
+      <circle cx="1068" cy="158" r="68" fill="none" stroke="#1e3a5f" stroke-width="1" stroke-dasharray="3 6" opacity="0.65"/>
+      <circle cx="1068" cy="158" r="122" fill="none" stroke="#1e3a5f" stroke-width="1" opacity="0.42"/>
+      <circle cx="1068" cy="158" r="176" fill="none" stroke="#162b4a" stroke-width="1" stroke-dasharray="2 8" opacity="0.38"/>
+
+      <!-- Topology links -->
+      <g fill="none" stroke="#264775" stroke-width="1.2" opacity="0.72">
+        <line x1="885" y1="112" x2="990" y2="76"/>
+        <line x1="990" y1="76" x2="1068" y2="158"/>
+        <line x1="885" y1="112" x2="1068" y2="158"/>
+        <line x1="862" y1="212" x2="966" y2="232"/>
+        <line x1="966" y1="232" x2="1068" y2="158"/>
+        <line x1="885" y1="112" x2="966" y2="232"/>
+        <line x1="990" y1="76" x2="1166" y2="96"/>
+        <line x1="1068" y1="158" x2="1166" y2="96"/>
+        <line x1="1068" y1="158" x2="1160" y2="226"/>
+        <line x1="1166" y1="96" x2="1226" y2="164"/>
+        <line x1="1160" y1="226" x2="1226" y2="164"/>
+        <line x1="966" y1="232" x2="1160" y2="226"/>
+        <line x1="1068" y1="158" x2="1226" y2="164"/>
+      </g>
+
+      <!-- Subtle pulsing packet dots (SMIL, zero JS) -->
+      <circle r="2.6" fill="#38c7f4" opacity="0.9">
+        <animateMotion dur="7s" repeatCount="indefinite" path="M 885 112 L 990 76 L 1068 158"/>
+        <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.15;0.85;1" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2.4" fill="#7cb0ff" opacity="0.85">
+        <animateMotion dur="8.5s" begin="1.4s" repeatCount="indefinite" path="M 862 212 L 966 232 L 1068 158"/>
+        <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.15;0.85;1" dur="8.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2.5" fill="#3b82f6" opacity="0.9">
+        <animateMotion dur="6.8s" begin="0.8s" repeatCount="indefinite" path="M 1068 158 L 1166 96 L 1226 164"/>
+        <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.15;0.85;1" dur="6.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2.2" fill="#38c7f4" opacity="0.8">
+        <animateMotion dur="9.2s" begin="2.8s" repeatCount="indefinite" path="M 1068 158 L 1160 226 L 1226 164"/>
+        <animate attributeName="opacity" values="0;0.85;0.85;0" keyTimes="0;0.15;0.85;1" dur="9.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2" fill="#7cb0ff" opacity="0.7">
+        <animateMotion dur="7.6s" begin="3.6s" repeatCount="indefinite" path="M 990 76 L 1166 96"/>
+        <animate attributeName="opacity" values="0;0.8;0.8;0" keyTimes="0;0.2;0.8;1" dur="7.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Outer nodes -->
+      <g>
+        <circle cx="885" cy="112" r="5" fill="#0c1527" stroke="#3b82f6" stroke-width="1.5"/>
+        <circle cx="885" cy="112" r="1.8" fill="#7cb0ff"/>
+
+        <circle cx="990" cy="76" r="4.5" fill="#0c1527" stroke="#38c7f4" stroke-width="1.4"/>
+        <circle cx="990" cy="76" r="1.6" fill="#38c7f4"/>
+
+        <circle cx="862" cy="212" r="4" fill="#0c1527" stroke="#2d4f80" stroke-width="1.4"/>
+        <circle cx="966" cy="232" r="5" fill="#0c1527" stroke="#3b82f6" stroke-width="1.5"/>
+        <circle cx="966" cy="232" r="1.8" fill="#7cb0ff"/>
+
+        <circle cx="1166" cy="96" r="4.5" fill="#0c1527" stroke="#3b82f6" stroke-width="1.4"/>
+        <circle cx="1166" cy="96" r="1.6" fill="#7cb0ff"/>
+
+        <circle cx="1160" cy="226" r="4.5" fill="#0c1527" stroke="#38c7f4" stroke-width="1.4"/>
+        <circle cx="1160" cy="226" r="1.6" fill="#38c7f4"/>
+
+        <circle cx="1226" cy="164" r="4" fill="#0c1527" stroke="#2d4f80" stroke-width="1.4"/>
+      </g>
+
+      <!-- Central shield-hex hub -->
+      <circle class="core-ring" cx="1068" cy="158" r="24" fill="none" stroke="#3b82f6" stroke-width="1.3"/>
+      <polygon points="1068,128 1094,143 1094,173 1068,188 1042,173 1042,143" fill="#0c1527" stroke="#3b82f6" stroke-width="1.7"/>
+      <polygon points="1068,139 1084,148 1084,168 1068,177 1052,168 1052,148" fill="#10203d" stroke="#38c7f4" stroke-width="1" opacity="0.85"/>
+      <circle cx="1068" cy="158" r="4.2" fill="#38c7f4"/>
+      <rect x="1014" y="206" width="108" height="17" rx="8.5" fill="#071122" stroke="#1e2d4a" stroke-width="0.8"/>
+      <text x="1068" y="218" text-anchor="middle" class="mono-label">DEFENSE MESH</text>
+    </g>
+
+    <!-- Left-side text content -->
+    <g transform="translate(64, 0)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="64" width="468" height="28" rx="14" fill="#0c1527" stroke="#1e2d4a" stroke-width="1"/>
+      <circle class="dot-pulse" cx="16" cy="78" r="3.5" fill="#3b82f6"/>
+      <text x="30" y="82.5" class="eyebrow">CYBERSECURITY ENGINEER · AI SECURITY · APPSEC</text>
+
+      <!-- Name -->
+      <text x="0" y="156" class="name">Kaarthikeyen G</text>
+
+      <!-- Positioning statement -->
+      <text x="0" y="198" class="tagline">I find where systems fail, then build what keeps them secure.</text>
+
+      <!-- Subtle hairline rule -->
+      <line x1="0" y1="224" x2="540" y2="224" stroke="#1e2d4a" stroke-width="1"/>
+
+      <!-- Footer metadata -->
+      <text x="0" y="256" class="meta">
+        Founder of <tspan fill="url(#brand)" font-weight="600">CYPHITE™</tspan><tspan fill="#4f6282">&#160;&#160;·&#160;&#160;</tspan>Bengaluru, India<tspan fill="#4f6282">&#160;&#160;·&#160;&#160;</tspan>Innovate · Educate · Secure
+      </text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" fill="none" stroke="#1e2d4a" stroke-width="1"/>
+</svg>
